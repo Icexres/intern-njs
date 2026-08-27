@@ -9,3 +9,6 @@ Some advanced javascript concepts execution order, priority , microtask and macr
 
 week 4:
 Learnt about react hooks, use effect usestate basics, other topics like prop drilling, use memo for cache,passing children as function
+
+Week 5:
+exploring ui libraries like material ui chakra ui and tailwind css
